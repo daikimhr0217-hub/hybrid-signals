@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-09T07:00:09+09:00",
+ "generated_at": "2026-12-10T07:02:06+09:00",
  "date": "2026-12-08",
  "old_hybrid": {
   "ndx_state": 1,
@@ -63,10 +63,14 @@
  },
  "soxl": {
   "strategy_version": "1.4",
-  "status": "ok",
-  "errors": [],
+  "status": "data_error",
+  "errors": [
+   {
+    "message": "データ取得失敗: HTTPSConnectionPool(host='query1.finance.yahoo.com', port=443): Max retries exceeded with url: /v8/finance/chart/%5ESOX?period1=757350000&period2=1796940031&interval=1d&events=div%2Csplit&includeAdjustedClose=true (Caused by NameResolutionError(\"HTTPSConnection(host='query1.finance.yahoo.com', port=443): Failed to resolve 'query1.finance.yahoo.com' ([Errno -3] Temporary failure in name resolution)\"))"
+   }
+  ],
   "date": "2026-12-08",
-  "latest_confirmed_session": "2026-12-08",
+  "latest_confirmed_session": null,
   "action": "CASH",
   "position": "CASH",
   "model_position": "CASH",
@@ -92,29 +96,22 @@
   "entry_signal_date": null,
   "model_entry_date": null,
   "model_entry_soxl_price": null,
-  "overheat": -0.1867380414220609,
+  "overheat": null,
   "overheat_warning": false,
   "sox_ret": null,
-  "close": 8933.8232421875,
-  "ma200": 10985.17291748047,
-  "vol20": 0.8766303683552447,
-  "entry_conditions": {
-   "sox_gt_ma150": false,
-   "ma20_gt_ma150": false,
-   "sox_gt_ma50": false,
-   "daily_ret_positive": false,
-   "ma200_uptrend": true,
-   "vol_low": false
-  },
+  "close": null,
+  "ma200": null,
+  "vol20": null,
+  "entry_conditions": null,
   "recent_events": []
  },
  "prices": {
-  "TQQQ": 48.19,
-  "GLDM": 74.41,
-  "DGP": 109.399,
+  "TQQQ": 47.84,
+  "GLDM": 74.6343,
+  "DGP": 110.33,
   "SHNY": 6.71,
-  "SOXL": 32.65
+  "SOXL": 34.89
  },
- "price_date": "2026-12-08",
- "price_source": "yahoo"
+ "price_date": null,
+ "price_source": "yahoo+cache"
 }
