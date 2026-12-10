@@ -1,30 +1,30 @@
 {
  "schema": 1,
- "generated_at": "2026-12-10T07:02:06+09:00",
- "date": "2026-12-08",
+ "generated_at": "2026-12-11T07:00:09+09:00",
+ "date": "2026-12-10",
  "old_hybrid": {
-  "ndx_state": 1,
-  "ndx_state_name": "防御",
+  "ndx_state": 2,
+  "ndx_state_name": "回復",
   "gold_state": -1,
   "gold_state_name": "退避",
   "ndx_position": [
    {
-    "label": "SMA50からの乖離",
-    "value": "-6.5%",
-    "note": "上回ればExit",
+    "label": "SMA200からの乖離",
+    "value": "-7.8%",
+    "note": "上回れば通常(0)へ",
     "ok": false
    },
    {
-    "label": "防御中安値からの回復",
-    "value": "+7.1%",
-    "note": "+15%でExit",
-    "ok": false
-   },
-   {
-    "label": "防御経過日数",
-    "value": "23日",
-    "note": "25日でタイムアウトExit",
+    "label": "回復前安値からの位置",
+    "value": "+4.3%",
+    "note": "経過5日超で-2%割れ→Defense逆戻り（あと4日は猶予）",
     "ok": true
+   },
+   {
+    "label": "回復経過日数",
+    "value": "1日",
+    "note": "",
+    "ok": null
    }
   ],
   "gold_position": [
@@ -36,7 +36,7 @@
    },
    {
     "label": "SMA200からの乖離(参考)",
-    "value": "-13.5%",
+    "value": "-14.8%",
     "note": "",
     "ok": null
    }
@@ -45,32 +45,28 @@
   "gold_weight": 0.0,
   "gold_leverage": 0.0,
   "gold_ticker": null,
-  "date": "2026-12-08"
+  "date": "2026-12-10"
  },
  "new_hybrid": {
   "ndx_vol_state": "ON",
-  "ndx_vol10": 0.274801019181504,
+  "ndx_vol10": 0.3063794829625271,
   "ndx_momentum_state": "ON",
   "ndx_252r": null,
   "cash_252r": null,
   "ndx_risk_on": true,
   "gold_vol_state": "OFF",
-  "gold_vol20": 0.2992283270208584,
+  "gold_vol20": 0.33173557820277727,
   "ndx_weight": 0.45,
   "gold_weight": 0.0,
-  "last_date": "2026-12-08",
+  "last_date": "2026-12-10",
   "last_momentum_check_date": "2026-11-30"
  },
  "soxl": {
   "strategy_version": "1.4",
-  "status": "data_error",
-  "errors": [
-   {
-    "message": "データ取得失敗: HTTPSConnectionPool(host='query1.finance.yahoo.com', port=443): Max retries exceeded with url: /v8/finance/chart/%5ESOX?period1=757350000&period2=1796940031&interval=1d&events=div%2Csplit&includeAdjustedClose=true (Caused by NameResolutionError(\"HTTPSConnection(host='query1.finance.yahoo.com', port=443): Failed to resolve 'query1.finance.yahoo.com' ([Errno -3] Temporary failure in name resolution)\"))"
-   }
-  ],
-  "date": "2026-12-08",
-  "latest_confirmed_session": null,
+  "status": "ok",
+  "errors": [],
+  "date": "2026-12-10",
+  "latest_confirmed_session": "2026-12-10",
   "action": "CASH",
   "position": "CASH",
   "model_position": "CASH",
@@ -79,8 +75,8 @@
   "cooldown_days": 5,
   "last_exit_date": "2026-10-19",
   "last_exit_reason": "normal_exit",
-  "earliest_buy_signal_date": "2026-12-09",
-  "earliest_buy_execution_date": "2026-12-10",
+  "earliest_buy_signal_date": "2026-12-11",
+  "earliest_buy_execution_date": "2026-12-14",
   "hold_since": null,
   "hold_days": null,
   "entry_high": null,
@@ -96,22 +92,29 @@
   "entry_signal_date": null,
   "model_entry_date": null,
   "model_entry_soxl_price": null,
-  "overheat": null,
+  "overheat": -0.19982588680617405,
   "overheat_warning": false,
   "sox_ret": null,
-  "close": null,
-  "ma200": null,
-  "vol20": null,
-  "entry_conditions": null,
+  "close": 8794.9453125,
+  "ma200": 10991.289479980469,
+  "vol20": 0.8710551160541552,
+  "entry_conditions": {
+   "sox_gt_ma150": false,
+   "ma20_gt_ma150": false,
+   "sox_gt_ma50": false,
+   "daily_ret_positive": false,
+   "ma200_uptrend": true,
+   "vol_low": false
+  },
   "recent_events": []
  },
  "prices": {
-  "TQQQ": 47.84,
-  "GLDM": 74.6343,
-  "DGP": 110.33,
+  "TQQQ": 44.38,
+  "GLDM": 73.01,
+  "DGP": 105.624,
   "SHNY": 6.71,
-  "SOXL": 34.89
+  "SOXL": 30.56
  },
- "price_date": null,
- "price_source": "yahoo+cache"
+ "price_date": "2026-12-10",
+ "price_source": "yahoo"
 }
