@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "generated_at": "2026-12-16T07:00:07+09:00",
- "date": "2026-12-15",
+ "generated_at": "2026-12-17T07:00:06+09:00",
+ "date": "2026-12-16",
  "old_hybrid": {
   "ndx_state": 2,
   "ndx_state_name": "回復",
@@ -10,19 +10,19 @@
   "ndx_position": [
    {
     "label": "SMA200からの乖離",
-    "value": "-8.8%",
+    "value": "-7.0%",
     "note": "上回れば通常(0)へ",
     "ok": false
    },
    {
     "label": "回復前安値からの位置",
-    "value": "+3.3%",
-    "note": "経過5日超で-2%割れ→Defense逆戻り（あと1日は猶予）",
+    "value": "+5.4%",
+    "note": "経過5日超で-2%割れ→Defense逆戻り（あと0日は猶予）",
     "ok": true
    },
    {
     "label": "回復経過日数",
-    "value": "4日",
+    "value": "5日",
     "note": "",
     "ok": null
    }
@@ -36,7 +36,7 @@
    },
    {
     "label": "SMA200からの乖離(参考)",
-    "value": "-14.1%",
+    "value": "-15.0%",
     "note": "",
     "ok": null
    }
@@ -45,28 +45,28 @@
   "gold_weight": 0.0,
   "gold_leverage": 0.0,
   "gold_ticker": null,
-  "date": "2026-12-15"
+  "date": "2026-12-16"
  },
  "new_hybrid": {
   "ndx_vol_state": "ON",
-  "ndx_vol10": 0.24896354949777297,
+  "ndx_vol10": 0.2836330499778594,
   "ndx_momentum_state": "ON",
   "ndx_252r": null,
   "cash_252r": null,
   "ndx_risk_on": true,
   "gold_vol_state": "OFF",
-  "gold_vol20": 0.32747620348826467,
+  "gold_vol20": 0.3293456301991285,
   "ndx_weight": 0.45,
   "gold_weight": 0.0,
-  "last_date": "2026-12-15",
+  "last_date": "2026-12-16",
   "last_momentum_check_date": "2026-11-30"
  },
  "soxl": {
   "strategy_version": "1.4",
   "status": "ok",
   "errors": [],
-  "date": "2026-12-15",
-  "latest_confirmed_session": "2026-12-15",
+  "date": "2026-12-16",
+  "latest_confirmed_session": "2026-12-16",
   "action": "CASH",
   "position": "CASH",
   "model_position": "CASH",
@@ -75,8 +75,8 @@
   "cooldown_days": 5,
   "last_exit_date": "2026-10-19",
   "last_exit_reason": "normal_exit",
-  "earliest_buy_signal_date": "2026-12-16",
-  "earliest_buy_execution_date": "2026-12-17",
+  "earliest_buy_signal_date": "2026-12-17",
+  "earliest_buy_execution_date": "2026-12-18",
   "hold_since": null,
   "hold_days": null,
   "entry_high": null,
@@ -92,29 +92,29 @@
   "entry_signal_date": null,
   "model_entry_date": null,
   "model_entry_soxl_price": null,
-  "overheat": -0.19660924881123074,
+  "overheat": -0.14908711123376123,
   "overheat_warning": false,
   "sox_ret": null,
-  "close": 8840.1865234375,
-  "ma200": 11003.595087890624,
-  "vol20": 0.8696236652275586,
+  "close": 9369.9296875,
+  "ma200": 11011.620356445312,
+  "vol20": 0.8976291738768877,
   "entry_conditions": {
    "sox_gt_ma150": false,
    "ma20_gt_ma150": false,
    "sox_gt_ma50": false,
-   "daily_ret_positive": false,
+   "daily_ret_positive": true,
    "ma200_uptrend": true,
    "vol_low": false
   },
   "recent_events": []
  },
  "prices": {
-  "TQQQ": 42.94,
-  "GLDM": 73.21,
-  "DGP": 106.448,
+  "TQQQ": 45.45,
+  "GLDM": 72.35,
+  "DGP": 103.284,
   "SHNY": 6.71,
-  "SOXL": 30.14
+  "SOXL": 35.96
  },
- "price_date": "2026-12-15",
+ "price_date": "2026-12-16",
  "price_source": "yahoo"
 }
