@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-19T07:00:12+09:00",
+ "generated_at": "2026-12-20T07:00:10+09:00",
  "date": "2026-12-18",
  "old_hybrid": {
   "ndx_state": 2,
@@ -92,12 +92,12 @@
   "entry_signal_date": null,
   "model_entry_date": null,
   "model_entry_soxl_price": null,
-  "overheat": -0.07615891491964559,
+  "overheat": -0.07615909109874382,
   "overheat_warning": false,
   "sox_ret": null,
-  "close": 10194.412109375,
-  "ma200": 11034.811369628906,
-  "vol20": 0.9427512874610802,
+  "close": 10194.41015625,
+  "ma200": 11034.81135986328,
+  "vol20": 0.9427512988187249,
   "entry_conditions": {
    "sox_gt_ma150": false,
    "ma20_gt_ma150": false,
